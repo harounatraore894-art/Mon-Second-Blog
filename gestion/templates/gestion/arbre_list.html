@@ -1,0 +1,11 @@
+<header>
+    <h1><a href="/">Le Blog de Django</a></h1>
+</header>
+
+{% for arbre in arbres %}
+<article>
+    <time>inventorié : {{ arbre.date_inventaire }}</time>
+    <h2><a href="">{{ arbre.essence }}</a></h2>
+    <p>{{ post.description }}</p>
+</article>
+{% endfor %}
